@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-groq
+langchain-tavily
+langchain-community
+duckduckgo_search
+wikipedia
+requests
+python-dotenv

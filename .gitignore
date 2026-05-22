@@ -1,0 +1,110 @@
+########################################
+# Python basics
+########################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+########################################
+# Virtual environments
+########################################
+venv/
+env/
+ENV/
+.env/
+.venv/
+pip-wheel-metadata/
+
+########################################
+# Environment variables (IMPORTANT for LangChain)
+########################################
+.env
+.env.*
+!.env.example
+
+########################################
+# Jupyter / notebooks
+########################################
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+########################################
+# Logs & runtime
+########################################
+*.log
+logs/
+runtime/
+*.pid
+
+########################################
+# Testing / coverage
+########################################
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+########################################
+# IDEs / editors
+########################################
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+########################################
+# LangChain / LLM artifacts
+########################################
+# Vector DB local stores (common ones)
+chroma_db/
+chromadb/
+faiss_index/
+weaviate_data/
+pinecone/   # only if using local exports
+
+# LangGraph / workflow state checkpoints
+checkpoints/
+state/
+graph_state/
+runs/
+sessions/
+
+# LangSmith traces (if stored locally)
+.langsmith/
+
+########################################
+# Model / cache files
+########################################
+.cache/
+hf_cache/
+huggingface/
+transformers_cache/
+
+########################################
+# OS files
+########################################
+.DS_Store
+Thumbs.db
+
+########################################
+# Docker
+########################################
+docker-compose.override.yml
+*.dockerignore
+
+########################################
+# Misc
+########################################
+*.tmp
+*.bak
+*.swp
